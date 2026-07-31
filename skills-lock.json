@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "founder-thought-leadership": {
+      "source": "shawnpang/startup-founder-skills",
+      "sourceType": "github",
+      "skillPath": "skills/founder-thought-leadership/SKILL.md",
+      "computedHash": "a95b037229b0114956f5bffd8c6b0c63c8eeed583e42eadd3af3031a88860340"
+    },
+    "leadership": {
+      "source": "travisjneuman/.claude",
+      "sourceType": "github",
+      "skillPath": "skills/leadership/SKILL.md",
+      "computedHash": "0196064565154c8502a371592cc9d0e2485c886db836760bc5ce944ecd2f3f9d"
+    },
+    "software-engineer": {
+      "source": "siviter-xyz/dot-agent",
+      "sourceType": "github",
+      "skillPath": "skills/software-engineer/SKILL.md",
+      "computedHash": "8e6dea5e5b2cdd6b0a382f15b5c58106fddc4969897a0ffcd42c3b0670372f29"
+    },
+    "thought-leadership": {
+      "source": "omer-metin/skills-for-antigravity",
+      "sourceType": "github",
+      "skillPath": "skills/thought-leadership/SKILL.md",
+      "computedHash": "4018d3ecc44757a6241bb3242a6ea19832eed9400b411cfd18ee76a841fd5ee9"
+    }
+  }
+}

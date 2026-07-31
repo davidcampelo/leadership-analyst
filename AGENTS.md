@@ -22,18 +22,38 @@ the accountable specialist or authority whose input is required.
 
 ## Repository Layout
 
-- `.github/agents/agile-specialist.agent.md` defines the user-facing Agile
-  specialist, its operating principles, routing rules, and response standards.
-- `.github/skills/<skill-name>/SKILL.md` is the entry point for one focused
+- `.agents/` contains agent definitions and skill activations.
+- `.agents/skills/<skill-name>/SKILL.md` is the entry point for one focused
   knowledge domain. It states when the skill applies, the procedure to follow,
   and its guardrails.
-- `.github/skills/<skill-name>/references/` contains the deeper domain knowledge
+- `.agents/skills/<skill-name>/references/` contains the deeper domain knowledge
   loaded by a skill when needed.
+- `.github/agents/agile-specialist.agent.md` defines the user-facing Agile
+  specialist, its operating principles, routing rules, and response standards.
+- `.github/skills/<skill-name>/SKILL.md` contains Agile-specific skills and their references.
 
-The knowledge base currently covers Agile foundations and frameworks, Scrum
-delivery, planning and estimation, teams and scaling, tooling, adoption and
-improvement, Extreme Programming practices, Agile design principles, package
-architecture, design patterns, and modeling case studies.
+The knowledge base currently covers:
+
+- **Leadership**: Executive decision-making, change management, crisis management, stakeholder management, board relations, organizational leadership, founder brand building, and thought leadership development.
+- **Agile Delivery**: Agile foundations and frameworks, Scrum delivery, planning and estimation, teams and scaling, tooling, adoption and improvement, Extreme Programming practices, Agile design principles, package architecture, design patterns, and modeling case studies.
+- **Software Engineering**: Code style, documentation, and development workflow principles.
+
+### Installed Leadership Skills
+
+- [`leadership`](.agents/skills/leadership/SKILL.md) owns executive
+  decision-making, change and crisis management, stakeholder and board
+  relations, team building, and organizational leadership.
+- [`founder-thought-leadership`](.agents/skills/founder-thought-leadership/SKILL.md)
+  owns founder-specific personal brand, original idea development, and audience
+  growth on X and LinkedIn.
+- [`thought-leadership`](.agents/skills/thought-leadership/SKILL.md) owns broader
+  individual or company authority building, including positioning, content
+  strategy, speaking, executive visibility, and industry narrative shaping.
+
+Use `founder-thought-leadership` when the founder context or social-platform
+growth is central. Use `thought-leadership` for broader executive, individual,
+or company authority. Combine either with `leadership` only when the request
+also requires an organizational or executive leadership decision.
 
 ## Content Architecture
 
