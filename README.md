@@ -29,13 +29,12 @@ The folder structure is organized under the following schema:
 
 ### Leadership & Executive Skills
 
-- [leadership](.agents/skills/leadership/SKILL.md) — Executive decision-making, change management, crisis management, stakeholder management, board relations, team building, and organizational leadership.
-- [founder-thought-leadership](.agents/skills/founder-thought-leadership/SKILL.md) — Founder-specific personal brand, original idea development, and audience growth on X and LinkedIn.
-- [thought-leadership](.agents/skills/thought-leadership/SKILL.md) — Individual or company authority building through positioning, content strategy, speaking, executive visibility, and industry narrative shaping.
-
-### Software Engineering Skills
-
+- [leadership](.agents/skills/leadership/SKILL.md) — Executive decision-making, change management, crisis management, stakeholder management, team building, and organizational leadership.
+- [thought-leadership](.agents/skills/thought-leadership/SKILL.md) — Building authority for individuals or organizations through positioning, content strategy, speaking, writing, executive visibility, and industry narrative shaping.
+- [founder-thought-leadership](.agents/skills/founder-thought-leadership/SKILL.md) — Building a founder's personal brand, original intellectual property, and relevant audience on Twitter/X or LinkedIn.
 - [software-engineer](.agents/skills/software-engineer/SKILL.md) — Core software engineering principles for code style, documentation, and development workflow.
+
+Use `leadership` for organizational leadership decisions and management situations. Use `thought-leadership` for general individual or company authority-building, and prefer `founder-thought-leadership` when the request is specifically about a founder's personal content, audience, or social platform strategy.
 
 ### Agile Delivery Skills (in `.github/skills/`)
 
